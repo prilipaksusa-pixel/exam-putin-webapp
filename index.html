@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Тарифы</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем Telegram Web App API -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <!-- Брендинг EXAM PUTIN -->
+            <h1 class="title"><span class="text-white">EXAM</span> <span class="text-blue">PUTIN</span></h1>
+            <p class="subtitle">Выберите подходящий тариф</p>
+        </header>
+
+        <main class="tariffs-grid">
+            <!-- Тариф Лайт -->
+            <div class="tariff-card" data-id="lite" data-name="Лайт" data-price="1190">
+                <div class="lottie-container" id="lottie-lite">
+                    <!-- Сюда подтянется lottie-анимация -->
+                </div>
+                <h2>Лайт</h2>
+                <ul class="features">
+                    <li>Базовые материалы</li>
+                    <li>Доступ в общий чат</li>
+                </ul>
+                <div class="price">1190 ₽</div>
+                <button class="select-btn">Выбрать</button>
+            </div>
+
+            <!-- Тариф Стандарт -->
+            <div class="tariff-card" data-id="standard" data-name="Стандарт" data-price="2490">
+                <div class="lottie-container" id="lottie-standard"></div>
+                <h2>Стандарт</h2>
+                <ul class="features">
+                    <li>Все материалы Лайт</li>
+                    <li>Проверка домашних заданий</li>
+                    <li>Приватный канал</li>
+                </ul>
+                <div class="price">2490 ₽</div>
+                <button class="select-btn">Выбрать</button>
+            </div>
+
+            <!-- Тариф VIP -->
+            <div class="tariff-card vip-card" data-id="vip" data-name="VIP All-Inclusive" data-price="4990">
+                <div class="lottie-container" id="lottie-vip"></div>
+                <h2>VIP All-Inclusive</h2>
+                <ul class="features">
+                    <li>Личное менторство</li>
+                    <li>Созвоны 1 на 1</li>
+                    <li>Гарантия результата</li>
+                </ul>
+                <div class="price">4990 ₽</div>
+                <button class="select-btn">Выбрать</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
